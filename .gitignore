@@ -5,3 +5,5 @@ train.csv
 .ipynb_checkpoints/
 __pycache__/
 .venv/
+data/
+dataset.csv
